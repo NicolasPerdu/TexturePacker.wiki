@@ -1,0 +1,1 @@
+You can found more informations on : [Sprite Sheet Generator](https://glusoft.com/tutorials/sfml/sprite-sheet-generator)
